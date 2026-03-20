@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif; 
+}
+
+
+main{
+    display:grid;
+    grid-template-columns: 30% 30% 30%;
+    gap: 40px;
+    margin:50px;
+}
+
+.profile-card{
+    width:350px;
+    height:200px;
+    position:relative;
+    background: #787676;
+    border-radius: 10px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+
+}
+
+
+.profile-card:hover{
+    transform:scale(1.2);
+    background-color: aliceblue;
+}
+
+
+.profile-card:hover .profile-card__content {
+    transform: translateY(-30px);
+}
+
+.profile-card__image img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+
+}
+
+.profile-card__image img:hover{
+    transform: scale(1.1);
+}
+.profile-card__content{
+    transition: all 0.3s ease;
+}
+
+.profile-card__content h2{
+    font-size:30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    transition: all 0.3s ease;
+}
+
+
+.profile-card__content p{
+    font-size: 16px;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    transition: all 0.3s ease;
+
+}
+
+.profile-card__content h2:hover{
+    transform:scale(1.05);
+    color:#df3522
+
+}
+
+.profile-card__content p:hover{
+    transform:scale(1.05);
+    color:#df3522;
+}
+
+.profile-card__extracontent{
+    position:absolute;
+    bottom:0;
+    right:40px;
+    visibility:hidden;
+    opacity:0;
+    transition: all 0.3s ease;
+    margin-top: 2px;
+}
+
+.profile-card:hover .profile-card__extracontent{
+    visibility:visible;
+    opacity:1;
+}
+
+.profile-card__extracontent p{
+    font-size: 14px;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    transition: all 0.3s ease;
+}
+
+.profile-card__extracontent p:hover{
+    transform:scale(1.05);
+    color:#df3522;
+}
+
+.profile-card__extracontent strong{
+    font:bold;
+    font-weight: 200;
+    color:black;
+}
+
+.profile-card__extracontent button{
+    padding: 6px 16px;
+    background-color: #df3522;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 3px;
+    margin-top: 2px;
+}
+
+.profile-card__extracontent button:hover{
+    background-color: lightgreen;
+    transform: scale(1.05);
+}
+
+@media(max-width:1000px)
+{
+    main{
+        grid-template-columns: 40% 40%;
+        gap: 20px;
+        margin: 20px;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 100%;
+        gap: 20px;
+        margin: 20px;
+    }
+}
